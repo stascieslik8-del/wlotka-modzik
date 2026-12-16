@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "wlotkamodzik",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "name": "Wlotka modzik",
   "description": "Pokazuje, gdzie jest twoj znajomy i ile metrow od ciebie.",
   "environment": "client",
